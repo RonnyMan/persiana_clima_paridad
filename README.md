@@ -1,5 +1,6 @@
 # Persiana del día ☀️
 
+RonnyMan
 Una página en React con una **persiana desplegable**: al hacer click en una imagen o mensaje se abre un panel con **hora actual**, **clima** y **notas**.
 Un **agente** (Cloudflare Worker con cron) consulta cada 30 minutos el clima (Open-Meteo) y el dólar, la UF y la UTM (mindicador.cl), y guarda los resultados.
 En **`/admin`** eliges la ciudad (con buscador) y escribes las notas.
