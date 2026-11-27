@@ -1,0 +1,22 @@
+name = "agente-clima"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# El agente se ejecuta solo cada 30 minutos
+[triggers]
+crons = ["*/30 * * * *"]
+
+# MISMO namespace KV que usa la página (web/wrangler.toml)
+[[kv_namespaces]]
+binding = "PERSIANA"
+id = "REEMPLAZAR_CON_ID_DEL_KV"
+
+# Ubicación POR DEFECTO (se usa hasta que elijas una ciudad en /admin)
+[vars]
+CIUDAD = "Santiago"
+LAT = "-33.4489"
+LON = "-70.6693"
+TZ = "America/Santiago"
+
+# ADMIN_KEY se configura como secreto, NO aquí:
+#   npx wrangler secret put ADMIN_KEY

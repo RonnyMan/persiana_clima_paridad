@@ -1,0 +1,17 @@
+name = "persiana-clima"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "./dist"
+
+# MISMO namespace KV que usa el agente (agente-clima/wrangler.toml)
+[[kv_namespaces]]
+binding = "PERSIANA"
+id = "REEMPLAZAR_CON_ID_DEL_KV"
+
+# Conexión directa con el Worker agente: al cambiar la ciudad en /admin,
+# la página le pide al agente que actualice el clima al instante.
+[[services]]
+binding = "AGENTE"
+service = "agente-clima"
+
+# ADMIN_KEY se configura como secreto en el panel de Cloudflare:
+# Pages → persiana-clima → Settings → Variables and Secrets

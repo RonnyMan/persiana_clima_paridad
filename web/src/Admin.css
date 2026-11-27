@@ -1,0 +1,87 @@
+.admin {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+.volver { color: #aab4cc; text-decoration: none; font-size: 0.9rem; }
+.admin h1 { margin: 12px 0 24px; font-size: 1.8rem; }
+
+.admin fieldset {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 16px;
+  margin: 0 0 16px;
+  background: rgba(255, 255, 255, 0.03);
+}
+.admin legend { padding: 0 6px; font-weight: 600; }
+
+.admin input,
+.admin textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: #0d1220;
+  color: inherit;
+  font: inherit;
+}
+.admin textarea { resize: vertical; }
+.admin input:focus,
+.admin textarea:focus { outline: 2px solid #f5b324; outline-offset: 1px; }
+
+.actual { margin: 0 0 12px; color: #aab4cc; }
+.actual strong { color: #eef1f8; }
+
+.resultados {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.resultados button {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+.resultados li + li { border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.resultados button:hover,
+.resultados button:focus-visible { background: rgba(245, 179, 36, 0.12); }
+.tz { color: #7d88a3; font-size: 0.8rem; white-space: nowrap; }
+
+.seleccion { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+.admin button.primario,
+.admin button.secundario {
+  font: inherit;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+}
+.admin button.primario {
+  width: 100%;
+  padding: 12px;
+  font-weight: 700;
+  background: #f5b324;
+  color: #1a1300;
+}
+.admin button.primario:disabled { opacity: 0.6; cursor: wait; }
+.admin button.secundario {
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.1);
+  color: inherit;
+}
+
+.mensaje { margin-top: 14px; padding: 10px 12px; border-radius: 10px; }
+.mensaje.ok { background: rgba(60, 180, 110, 0.15); color: #9fe3b9; }
+.mensaje.error { background: rgba(220, 70, 70, 0.15); color: #f3a6a6; }
+
+.admin .tenue { color: #7d88a3; margin: 8px 0 0; }
+.seleccion + .primario { margin-top: 12px; }
